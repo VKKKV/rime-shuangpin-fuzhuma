@@ -105,7 +105,7 @@ for i in range(ord('a'), ord('z')+1):
 file_path = "custom_phrase_super_3jian_no_conflict.txt"
 
 with open(file_path, "w") as file:
-    file.write("## 超强3简 使用deal_super_3jian——no_conflict.py生成\n")
+    file.write("## 超强3简 使用deal_super_3jian_no_conflict.py生成\n")
                 
 
 # 遍历字符串序列
