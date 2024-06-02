@@ -477,7 +477,7 @@ a free list	免税商品表,免费入场观众名单
 a free wind	顺风
 a french window	a French window\n落地式门窗,落地式长窗
 a friend in court	有势力的朋友
-a friend in need is a friend in deed	A friend in need is a friend in deed\n\n患难中的朋友才是真正的朋友;患难识知己,雪中送炭真君子
+a friend in need is a friend in deed	A friend in need is a friend in deed\n患难中的朋友才是真正的朋友;患难识知己,雪中送炭真君子
 a friend in need is a friend indeed	A friend in need is a friend indeed.\nst. 患难见真金.
 a frog in the throat	轻度喉哑
 a fruit of sbs loins	a fruit of sb.'s loins\n某人生的孩子
@@ -2152,7 +2152,7 @@ accepter	n. 领受人;承诺人;承兑人
 accepting	ing. 接受
 acceptor	n. 受主,承兑人,接受器
 access	n. 访问\nn. 通路,进入,使用权,发作
-access control list	Access Control List\n\n访问控制表,(大多数网络安全系统是通过选择服务方式实现的。它是控制提供或拒绝服务的常用方式)
+access control list	Access Control List\n访问控制表,(大多数网络安全系统是通过选择服务方式实现的。它是控制提供或拒绝服务的常用方式)
 access road	入境道路;支路,岔路
 access time	访问时间
 accessary	a. 附属的,附带的,从犯的\nn. 同谋,从犯,附件
@@ -3306,7 +3306,7 @@ address book	通讯录
 address list	Address List\n通讯录
 address oneself to	对…致词,对…给予足够重视
 address resolution	地址转换,(将Internet地址转变为相对应实际地址的一种转换)
-address resolution protocol	Address Resolution Protocol\n\n地址转换协议,(用来动态找出主机实际网络硬件地址对应的IP地址)
+address resolution protocol	Address Resolution Protocol\n地址转换协议,(用来动态找出主机实际网络硬件地址对应的IP地址)
 address type	Address Type\n地址类型
 addressable	a. 可设定位址的
 addressed	pp. 编址
@@ -3569,7 +3569,7 @@ administrate	vt. 管理,支配
 administration	n. U管理,经营;C行政,行政机关,政府
 administrative	a. 管理的,行政的
 administrative court	n. 行政法庭
-administrative domain	Administrative Domain\n\n管理域,(它是主机,路由器和内部连通网络的集合。由专门的管理者集中控制运作)
+administrative domain	Administrative Domain\n管理域,(它是主机,路由器和内部连通网络的集合。由专门的管理者集中控制运作)
 administrative law	n. 行政法
 administrator	n. 管理人,行政官
 administratrix	n. 女管理人,女遗产管理人
@@ -8399,7 +8399,7 @@ anonaine	番荔枝碱
 anonym	n. 假名,化名,匿名者
 anonymity	n. 匿名,笔者不明
 anonymous	Anonymous\nn. 无记录\na. 作者不详的,佚名的,无名的
-anonymous ftp	anonymous FTP\n\n匿名文件传输协议,(它是FTP的一种开放公用帐号。供INTERNET上任一使用者使用)
+anonymous ftp	anonymous FTP\n匿名文件传输协议,(它是FTP的一种开放公用帐号。供INTERNET上任一使用者使用)
 anonymously	ad. 不具名地;化名地
 anonymousness	n. 不具名;化名
 anopheles	n. 疟蚊
@@ -10006,7 +10006,7 @@ application	Application\nn. 申请,申请书;应用,用途;勤奋,勤勉\nn.\n�
 application form	申请表
 application icon	应用程序图标
 application layer	应用层,(应用层位于网络协议的最上层。应用层负责与语意有关的工作)
-application program interface	Application Program Interface\n\n应用程序接口,(一组传统调用界面。其中定义了软件封包如何启动服务)
+application program interface	Application Program Interface\n应用程序接口,(一组传统调用界面。其中定义了软件封包如何启动服务)
 application shortcut key	应用程序快捷键
 application swap file	应用程序交换文件
 application window	应用程序窗口
@@ -10501,7 +10501,7 @@ archy	拱形的
 arciform	a. 拱状的,弓形的
 arcilla	粗酒石
 arcing	adj. 电弧的
-arcmail	ARCMAIL\n\n压缩包,(指经过压缩程序处理过的信件邮包,在此表示是使用ARC压缩的信件)
+arcmail	ARCMAIL\n压缩包,(指经过压缩程序处理过的信件邮包,在此表示是使用ARC压缩的信件)
 arcocentrum	弓成椎体
 arcograph	n. 圆弧规
 arconograph	电弧稳定性测定仪
@@ -12335,7 +12335,7 @@ asynchronism	n. 非同时性
 asynchronization	异步
 asynchronous	异步的,异步
 asynchronous communication	异步通讯,(是一种使用起始与终止位元来表示数据传输开始与结束的数据通讯方法)
-asynchronous transfer mode	Asynchronous Transfer Mode\n\n异步传输模式,(是一种利用固定大小封包动态调配频宽的方法,也叫快速信包)
+asynchronous transfer mode	Asynchronous Transfer Mode\n异步传输模式,(是一种利用固定大小封包动态调配频宽的方法,也叫快速信包)
 asynchrony	不同时性
 asynclitism	头盆倾度不均
 asyndetic	a. 接续词省略的
@@ -12441,7 +12441,7 @@ at bay	处于绝境,走投无路,背水一战
 at best	最好,至多,充其量
 at birth	在出生时
 at bottom	根本上,实质上,实际上
-at call1	at call1.\n\n随时准备帮忙或服务,随叫随到,一接到召唤;可以随时支付的
+at call1	at call1.\n随时准备帮忙或服务,随叫随到,一接到召唤;可以随时支付的
 at category number	at Category Number\n分组分类汇总字段
 at choice	ad. 供任选
 at close quarters	逼近地,短兵相接地
@@ -13221,7 +13221,7 @@ atxrp	ATXRP\nAppleTalk扩展远程打印机
 atyidae	Atyidae\n阿虾科
 atypic	a. 不合型的;不定形的;破格的
 atypical	a. 非典型的
-au	AU\n接入单元\n<hr>\n.AU\n\n一种语音文件扩展名,(在多媒体中,一种常用的语音文件格式)
+au	AU\n接入单元\n<hr>\n.AU\n一种语音文件扩展名,(在多媒体中,一种常用的语音文件格式)
 auantic	萎缩的
 aubade	n. 晨间音乐
 auberge	n. 客栈
@@ -13761,7 +13761,7 @@ autonomics	n. 自动系统程序控制研究
 autonomist	n. 主张自治者,自治论者
 autonomotropic	亲植物神经系统的
 autonomous	a. 自治的
-autonomous system	Autonomous System\n\n自治系统,(统一管理下的一组路由器,运用一般内部网关通讯协议传送数据包的系统)
+autonomous system	Autonomous System\n自治系统,(统一管理下的一组路由器,运用一般内部网关通讯协议传送数据包的系统)
 autonomously	ad. 自律地
 autonomy	n. 自治
 autonym	n. 本名;实名;以本名写的作品
@@ -15837,11 +15837,11 @@ batboy	n. 球队兼做杂事的少年
 batch	n. 一次所烘的面包,一次所制之量,一组,批,成批,分批\nn. 批,成批,分批
 batch file	批处理文件
 batch program	批处理程序
-batchdownload	batch-download\n\n批量下载,(指的是一次从网络上接收多个(两个以上)文件到本机)
+batchdownload	batch-download\n批量下载,(指的是一次从网络上接收多个(两个以上)文件到本机)
 batched	成批的
 batching	批处理
 batchmeter	分批计
-batchupload	batch-upload\n\n批量上传,(指的是一次从本机向网络传送多个(两个以上)文件)
+batchupload	batch-upload\n批量上传,(指的是一次从本机向网络传送多个(两个以上)文件)
 batchwise	分批发酵法
 bate	vt. 减弱,减少,降低,软化\nn. 大怒
 bateau	n. 小舟
@@ -18686,7 +18686,7 @@ bering sea	Bering sea\nn. 白令海
 bering strait	Bering strait\nn. 白令海峡
 berkeleian	Berkeleian\na. George爱尔兰的哲学家
 berkeley	Berkeley\n伯克利市
-berkeley internet name domain	Berkeley Internet Name Domain\n\n(简称为BIND,此DNS服务器是由加洲伯克莱大学开发及推广的,它是许多商业BIND的起源者)
+berkeley internet name domain	Berkeley Internet Name Domain\n(简称为BIND,此DNS服务器是由加洲伯克莱大学开发及推广的,它是许多商业BIND的起源者)
 berkelium	n. 放射性元素,符号Bk,原子序为98
 berkeyite	天蓝石
 berkshire	Berkshire\nn. 波克夏,黑白色的猪
@@ -19004,7 +19004,7 @@ beyond gainsay	毋庸置疑,不可否认
 beyond hope	没有希望
 beyond measure	无法估计,无法衡量的,极度的,无比的
 beyond ones control	beyond one's control\n不受某人控制的
-beyond ones depth	beyond one's depth\n\n在水深过头的地方;超出自己的理解能力,对某人一窍不通
+beyond ones depth	beyond one's depth\n在水深过头的地方;超出自己的理解能力,对某人一窍不通
 beyond ones expectation	beyond one's expectation\n出乎意料,始料未及
 beyond ones ken	beyond one's ken\n超出某人的知识范围,是某人所不能理解的
 beyond ones means	beyond one's means\n超出某人的收入,支付不起
@@ -19291,7 +19291,7 @@ bigemina	二联脉
 bigeminal	二联的
 bigeminum	二叠体
 bigeminy	二联
-bigendian	big-endian\n\n(一种二进制数据储存和传输格式,位于前面的是最高位位元或位元组)
+bigendian	big-endian\n(一种二进制数据储存和传输格式,位于前面的是最高位位元或位元组)
 bigener	属间杂种
 bigfoot	大脚
 bigg	n. 大麦之一种
@@ -19502,7 +19502,7 @@ binghi	n. 澳洲原居民;兄弟
 bingle	n. 安打,打出安打,短发
 bingo	n. 一种赌博游戏
 bingy	n. 肚子
-binhex	BINHEX\n\n将二进制文件转换成ASCII,(提供了将二进制数据文件转换成\nASCII文件的功能。早期使用于APPLE MACINTOSH 系统中)
+binhex	BINHEX\n将二进制文件转换成ASCII,(提供了将二进制数据文件转换成\nASCII文件的功能。早期使用于APPLE MACINTOSH 系统中)
 binifibrate	比尼贝特
 biniramycin	比尼拉霉素
 binistor	n. 双稳负阻四极电晶体
@@ -22227,7 +22227,7 @@ break off a habit	改掉…习惯
 break off an action	停止行动,停战
 break off ones engagement to	break off one's engagement to\n解除与…的婚约
 break on all errors	Break on All Errors\n在每个错误点上终止
-break ones back	break one's back\n\n把某人压得喘不过气来,把某人压垮;折断筋骨,辛勤工作
+break ones back	break one's back\n把某人压得喘不过气来,把某人压垮;折断筋骨,辛勤工作
 break ones engagement	break one's engagement\n毁约,解除婚约
 break ones fast	break one's fast\n停止禁食,开斋,吃早饭
 break ones heart	break one's heart\n使某人悲痛欲绝
@@ -23775,7 +23775,7 @@ burtoning	装卸货固定伸臂
 burundi	Burundi\nn. 布隆迪
 burweed	n. 生长果球的草类
 bury	vt. 埋葬,掩埋,埋头,专心
-bury ones head in the sand	bury one's head in the sand\n\n不愿意接受或正视现实,采取鸵鸟政策;逃避现实,自欺欺人
+bury ones head in the sand	bury one's head in the sand\n不愿意接受或正视现实,采取鸵鸟政策;逃避现实,自欺欺人
 bury the hatches	休战,和解,言归于好,化干戈为玉帛
 bury the hatchet	休战,和解,言归于好,化干戈为玉帛
 burying	n. 埋,埋葬
@@ -23898,7 +23898,7 @@ butantriol	丁三醇
 butaperazine	布他哌嗪
 butazolidin	保泰松; 苯丁唑酮; 苯丁唑啉
 butazolidine	苯基丁氮酮
-butch	a. [同性恋女子的] 男性化\n<hr>\nbutch                  (\n\n指女人)行为及服装倾向男性的,(指男人)过於男子气的
+butch	a. [同性恋女子的] 男性化\n<hr>\nbutch                  (\n指女人)行为及服装倾向男性的,(指男人)过於男子气的
 butcher	n. 屠夫,肉商,小贩\nvt. 屠宰,屠杀
 butcher knife	n. 屠刀
 butcherbird	n. 百劳鸟
@@ -31425,7 +31425,7 @@ clientage	n. 委托关系
 clientele	n. 诉讼委托人,客户
 clients	委托方
 clientserver	client/server\n客户/服务器  ;\n(它是由客户与提供服务的服务器组成的网络结构。用户可以要求服务器提供各种服务,如索引数据库,存取数据等等)
-clientserver software	client/server software\n\n客户/服务器软件,(网际网络系统中很普遍的一种软件结构,在此结构中,\n位于客户端的小系统可以通过网络,享受远端服务器提供的数据管理服务)
+clientserver software	client/server software\n客户/服务器软件,(网际网络系统中很普遍的一种软件结构,在此结构中,\n位于客户端的小系统可以通过网络,享受远端服务器提供的数据管理服务)
 clientsserver	clients/server\n委托方/服务方
 cliff	n. 悬崖,绝壁
 cliff hanger	结果,到最後才揭晓的竞赛
@@ -34239,7 +34239,7 @@ confluence	n. 合流,合流点,集合,人群
 confluens	融合
 confluent	a. 合流的,汇合的,融合性的\nn. 汇合的河流,支流
 conflux	n. 合流;合流点;群众
-confmail	ConfMail\n\n信件处理程序,(适用于Opus及Fido或信件格式与其相同的系统)
+confmail	ConfMail\n信件处理程序,(适用于Opus及Fido或信件格式与其相同的系统)
 confocal	共焦; 共焦的
 conform	vt. 使一致,遵守,使顺从\nvi. 一致,符合,适应环境\na. 一致的,顺从的
 conform to	符合,适合,与…一致;遵守,遵照
@@ -34431,7 +34431,7 @@ connecting	n. 接
 connection	n. 联接,连结,联系;亲戚关系
 connectionism	联接主义,连接机制
 connectionless	无连接方式,(这种数据收发方式并不预先对收发双方,作先期控制动作,从网络丢出的数据包,由各不相同的路径抵达接收端)
-connectionoriented	connection-oriented\n\n面向连接方式,(通过预先定义三阶段,实现数据收发控制的数据发收方式。此三阶段为:建立连结、数据收发、释放连结)
+connectionoriented	connection-oriented\n面向连接方式,(通过预先定义三阶段,实现数据收发控制的数据发收方式。此三阶段为:建立连结、数据收发、释放连结)
 connections	连接点
 connectitvity	连通
 connective	a. 连接着,连接的\nn. 连接物,连接词
@@ -34844,7 +34844,7 @@ continum	连续区
 continuous	Continuous\na. 连续的,继续的,连续不断的\na. 连续的
 continuous blocks	连续块
 continuous loop	Continuous Loop\n连续循环
-continuous mail	Continuous mail\n\n连续邮件,(一种随时送出的邮件,它并不需要等到送信时间到才送出。有些BBS站在特定的时段会拒绝接收此种紧急邮件)
+continuous mail	Continuous mail\n连续邮件,(一种随时送出的邮件,它并不需要等到送信时间到才送出。有些BBS站在特定的时段会拒绝接收此种紧急邮件)
 continuously	ad. 连接地,不断地
 continuum	n. 连续,连续统,闭联集
 contline	n. 空隙
@@ -37191,7 +37191,7 @@ crosspiece	n. 横木,横档儿,闩
 crosspoint	相交点; 交叉点; 交换单元
 crosspointer	交叉指针; 双针
 crosspollinate	cross-pollinate\nvt.\nvi. 异花受粉
-crosspost	cross-post\n\n交叉邮寄,(指一封讨论信同时被发送到一个以上信区的行为)
+crosspost	cross-post\n交叉邮寄,(指一封讨论信同时被发送到一个以上信区的行为)
 crosspurpose	cross-purpose\nn. 相反的目的,不一致的目的,不一致问答戏
 crossquestion	cross-question\nn. 盘问,讯问\nvt. 盘问,审问
 crossrail	n. 横木
@@ -38444,7 +38444,7 @@ cybernetician	控制论专家
 cyberneticist	n. 神经机械学者
 cybernetics	控制论
 cyberpunk	计算机影响下的幻想狂
-cyberspace	CYBERSPACE\n\n电子世界,(用来描述计算机世界所能存取信息的总集合)
+cyberspace	CYBERSPACE\n电子世界,(用来描述计算机世界所能存取信息的总集合)
 cyboma	集散微晶
 cyborg	电子人,靠机械装置维持生命的人
 cybotaxis	群聚性
@@ -38479,7 +38479,7 @@ cyclethrin	环虫菊
 cycleweld	合成树脂粘结剂
 cyclexanone	吗乙环戊酮; 环沙酮
 cyclic	循环的
-cyclic redundancy check	Cyclic Redundancy Check\n\n循环冗余校验,(简称为CRC。它是在发收数据时,确保数据准确的一种检验方式)
+cyclic redundancy check	Cyclic Redundancy Check\n循环冗余校验,(简称为CRC。它是在发收数据时,确保数据准确的一种检验方式)
 cyclical	a. 周期的;轮转的;循环的
 cyclicity	周期性
 cyclics	环状化合物
@@ -39484,7 +39484,7 @@ data base	基本数据,数据库
 data bit	Data Bit\n数据位
 data buffer	数据缓冲区
 data compression	利用压缩资料的技术来减少通讯传输的负载
-data encryption key	Data Encryption Key\n\n数据密钥,(简称为DEK。它将信息进行加密,并作为该信息完整性检查的依据)
+data encryption key	Data Encryption Key\n数据密钥,(简称为DEK。它将信息进行加密,并作为该信息完整性检查的依据)
 data entry mode	Data Entry Mode\n数据输入方式
 data exchange system	数据交换机
 data file	数据文件
@@ -39498,10 +39498,10 @@ data screen	n. 资料荧幕
 data series	Data Series\n数据系列
 data series in	Data Series in\n数据系列在
 data sheet	Data sheet\n数据表
-data terminal ready	DATA TERMINAL READY\n\n数据终端准备好,(指RS-232C的第20脚,在DTE已加电并已准备好时为HI,用来通知计算机可以发送数据)
+data terminal ready	DATA TERMINAL READY\n数据终端准备好,(指RS-232C的第20脚,在DTE已加电并已准备好时为HI,用来通知计算机可以发送数据)
 data type	数据类型
 data view	Data View\n数据视图
-database	data-base\nn. 资料库\n<hr>\n\n数据库;(所谓数据库服务系统是指利用数据库数据一致、资源共享及减少重覆等特性,结合通讯技术,\n通过网络系统提供信息服务)
+database	data-base\nn. 资料库\n<hr>\n数据库;(所谓数据库服务系统是指利用数据库数据一致、资源共享及减少重覆等特性,结合通讯技术,\n通过网络系统提供信息服务)
 databits	data-bits\n数据位
 datable	a. 可确定时代的\nn. 按日计工资
 databook	清单; 数据表
@@ -39723,7 +39723,7 @@ ddm	DDM\n分布式数据管理
 ddn	DDN\n防卫数据网
 dds	DDS\n数据电视数字服务
 ddss	DDSS\n分布式决策支持系统
-ddt	DDT\n\n点点通,[地球村互联网络词典的简称,是阅读英文电子资料必备的辅助工具]
+ddt	DDT\n点点通,[地球村互联网络词典的简称,是阅读英文电子资料必备的辅助工具]
 ddts	DDTS\n分布式数据测试系统
 de	d/e\nn. 出口申报丹
 de facto	事实上,实际上
@@ -45113,7 +45113,7 @@ distribute sth among	distribute sth among ...\n在…中间分配某物
 distribute sth round	分发某物
 distribute sth to	distribute sth to ...\n把某物分配给…
 distributed	a. 分散对齐
-distributed computing environment	Distributed Computing Environment\n\n分布式计算环境,(简称为DCE。一种标准程序接口及服务功能化结构。它使应用程序分配于网络中各不相同计算机系统的信息透明化)
+distributed computing environment	Distributed Computing Environment\n分布式计算环境,(简称为DCE。一种标准程序接口及服务功能化结构。它使应用程序分配于网络中各不相同计算机系统的信息透明化)
 distributed database	分布式数据库,(它是指一组可能有不同格式,\n可能储存于不同地方的数据,\n但在操作上将这些数据透明,\n用户就象操作单一数据库一样)
 distributer	n. 分发者,散布者,配电盘
 distributing	vbl. 分配,分发,分布
@@ -45843,7 +45843,7 @@ dom	n. 加于天主教修道僧的姓名前的尊称
 domain	Domain\nn. 领土,版图;领域,范围;专业,专长
 domain name	域名,(它将INTERNET上的IP地址,用文字表示。假设IP地址是一个人的身份证号码,那么,域名就是一个人的名字[但该名字唯一])
 domain name server	负责将领域名称转换为数字的IP地址伺服器
-domain name service	Domain Name Service\n\n域名服务,(将网络上的域名转换成IP地址,提供用户标识、查询并连接网络上各计算机的主机)
+domain name service	Domain Name Service\n域名服务,(将网络上的域名转换成IP地址,提供用户标识、查询并连接网络上各计算机的主机)
 domainname	域名
 domanial	a. 拥有领土的,领域的,土地的
 domatium	虫菌穴
@@ -48077,7 +48077,7 @@ echinus	n. 刺海胆
 echiuroidea	Echiuroidea\n棘尾门
 echo	n. 回声,回响;附和者,应声虫\nvi. 发出回声\nvt. 重复,模仿
 echo back	发出回声,回响,共鸣
-echo tag	Echo Tag\n\n应答标签,(在BBS网络操作中,为能分辨各个不同会议信件的主体内容,而事先规定的便于程序处理的一个代码)
+echo tag	Echo Tag\n应答标签,(在BBS网络操作中,为能分辨各个不同会议信件的主体内容,而事先规定的便于程序处理的一个代码)
 echocardiogram	超声心动图
 echocardiography	超声波心动描记法
 echocardiophone	超声心音计
@@ -48095,7 +48095,7 @@ echokinesia	模仿运动
 echokinesis	模仿运动
 echolalia	模仿言语
 echolocation	n. 回声定位
-echomail	Echomail\n\n自动信件共享系统,(这种信件会自动传遍所有参与的BBS站点,也可称之为'会议信件'。只要该BBS站事先设定好要接收的信区,\n然后,使任一站成为其上级站,\n便可以自动地取得所要的会议信件)
+echomail	Echomail\n自动信件共享系统,(这种信件会自动传遍所有参与的BBS站点,也可称之为'会议信件'。只要该BBS站事先设定好要接收的信区,\n然后,使任一站成为其上级站,\n便可以自动地取得所要的会议信件)
 echomatism	模仿动作; 模仿行动
 echometer	探鱼仪; 音响测深机; 回声探测仪
 echometry	测回声术
@@ -52571,7 +52571,7 @@ etherize	vt. 以醚麻醉,化成为醚
 etherlink	以太网
 ethermail	Ethermail\n以太网电子邮件
 ethernet	Ethernet\n以太网  ;\n(一种以基频通讯技术为基础的高传输网络硬件标准。是一个很受欢迎的局域网络)
-ethernet meltdown	Ethernet meltdown\n\n(导致Ethernet网络饱和的事件,该事件通常是由非法数据包或错误投递数据包导致。通常只持续一段短暂时间)
+ethernet meltdown	Ethernet meltdown\n(导致Ethernet网络饱和的事件,该事件通常是由非法数据包或错误投递数据包导致。通常只持续一段短暂时间)
 etherobacillin	醚浸出菌素
 etheromania	醚瘾
 etherometer	乙醚滴定器
@@ -52898,7 +52898,7 @@ eudidymite	双晶石
 eudiemorrhysis	毛细管血行正常
 eudiometer	n. 测气管
 eudipsia	渴感正常
-eudora	EUDORA\n\n电子邮件软件,(是用户端收发邮件用的管理软件。在WINDOWS环境中,可用于PPP/SLIP模式及POP3/SMTP协议收发信和转信,\n当新邮件到时,它会提醒您邮件的到达)
+eudora	EUDORA\n电子邮件软件,(是用户端收发邮件用的管理软件。在WINDOWS环境中,可用于PPP/SLIP模式及POP3/SMTP协议收发信和转信,\n当新邮件到时,它会提醒您邮件的到达)
 eudoxid	合体节
 eudoxidae	Eudoxidae\n真光水母科
 euechinoidea	Euechinoidea\n真海胆亚纲
@@ -53219,7 +53219,7 @@ evasive	a. 逃避的,回避的,托辞的
 evasively	ad. 推诿地
 evasiveness	n. 逃避;回避;推诿
 evatron	自动控制用热离子变阻器
-evdict	EVDICT\n\n点点通[简称],地球村互联网络词典[全称],是阅读英文电子资料必备的辅助工具
+evdict	EVDICT\n点点通[简称],地球村互联网络词典[全称],是阅读英文电子资料必备的辅助工具
 eve	n. 前夜,前夕
 evection	n. 出差
 evelid	n. 眼皮
@@ -53312,7 +53312,7 @@ every jack has his jill	Every Jack has his Jill.\nst. 人各有偶.
 every last	一切,完全,全部
 every last bit of	全部,所有
 every little bit of	每一点点,全部的,所有的
-every man has a fool in his sleeve	Every man has a fool in his sleeve\n\n人人都有糊涂的时候;智者千虑,必有一失;聪明一世,糊涂一时;马有失蹄
+every man has a fool in his sleeve	Every man has a fool in his sleeve\n人人都有糊涂的时候;智者千虑,必有一失;聪明一世,糊涂一时;马有失蹄
 every man jack	every man Jack\n每人,人人
 every mans meat	every man's meat\n适合每个人的东西
 every miller draws water to his own mill	Every miller draws water to his own mill.\nst. 人人为己.
@@ -53671,7 +53671,7 @@ exdermoptosis	皮质腺肥大
 exdirectory	ex-directory\na. 不记载于电话号码簿的
 exdrawing	无抽签的利益
 exducer	出口导风轮; 出口导流器
-exe	EXE\nn. 可执行程序,DOS文件扩展名:可执行程序\n<hr>\n.EXE\n\n可执行文件扩展名,(在DOS和WINDOWS环境下,用它标明的文件都是可以执行的)
+exe	EXE\nn. 可执行程序,DOS文件扩展名:可执行程序\n<hr>\n.EXE\n可执行文件扩展名,(在DOS和WINDOWS环境下,用它标明的文件都是可以执行的)
 exe2bin	n. (DOS)将EXE文件转换成二进制文件的程序
 exeat	n. 外宿许可;欠席许可[学校的]
 exec	n. execute的简写;执行;运行
@@ -54290,7 +54290,7 @@ extend sth with	extend sth with ...\n给某物搀入…
 extend the deadline until	extend the deadline until ...\n把截止期限延长到…
 extendability	可延伸性
 extended	a. 广大的,扩大范围的,长期的
-extended binary coded decimal interchange code	Extended Binary Coded Decimal Interchange Code\n\n(简称为EBCDIC。它是IBM计算机系统所使用的位元与数字的对照编码方式)
+extended binary coded decimal interchange code	Extended Binary Coded Decimal Interchange Code\n(简称为EBCDIC。它是IBM计算机系统所使用的位元与数字的对照编码方式)
 extended break	长时间休息
 extended character format	扩展字符格式
 extended character set	扩展字符集
@@ -56427,7 +56427,7 @@ fib	n. 小谎,一击,打\nvi. 撒小谎\nvt. 一击,打
 fibber	n. 撒小谎者
 fibcrsope	n. 纤维镜
 fiber	n. =fibre
-fiber distributed data interface	Fiber Distributed Data Interface\n\n光纤分布式数据接口,(简称为FDDI。高速(100Mb/s0)局域网络标准)
+fiber distributed data interface	Fiber Distributed Data Interface\n光纤分布式数据接口,(简称为FDDI。高速(100Mb/s0)局域网络标准)
 fiberarthroscopy	纤维关节镜检查
 fiberboard	n. 纤维板
 fiberbronchoscope	纤维支气管镜
@@ -59158,7 +59158,7 @@ forcipression	钳压法
 forcipressure	钳压法
 forcipulatida	Forcipulatida\n钳棘目
 ford	n. 浅滩\nvt.\nvi. 涉过,涉水\nn. 福特车
-ford family	Ford family\n\n坐汽车到处找工作的家庭,轮子上的一家人,到处流浪的家庭
+ford family	Ford family\n坐汽车到处找工作的家庭,轮子上的一家人,到处流浪的家庭
 fordism	Fordism\n福特制
 fordo	vt. 杀,毁灭,使疲倦
 fordone	a. 筋疲力尽的
@@ -60630,7 +60630,7 @@ full out	最快地,以最大能量
 full page	Full Page\n整个页面
 full path	全称路径
 full screen	Full Screen\n全屏幕
-full server ftp	full server FTP\n\n(FTP的一种,和匿名FTP不同,它需要该系统的帐号与密码,否则无法进入系统)
+full server ftp	full server FTP\n(FTP的一种,和匿名FTP不同,它需要该系统的帐号与密码,否则无法进入系统)
 full size	Full Size\n实际大小
 full split	全速地,开足马力地
 full steam ahead	开足马力,加油,全速前进
@@ -64933,7 +64933,7 @@ go through the hoops	v. 经受磨练
 go through the mill	经历磨炼,历尽沧桑,从痛苦中学到经验
 go through the motions of	装出…的样子,做出…姿态
 go through with	完成
-go to	Go To\n\n等于,相当于;用于,花费在;求助于,诉诸于;出席,参加;有助于
+go to	Go To\n等于,相当于;用于,花费在;求助于,诉诸于;出席,参加;有助于
 go to arms	v. 诉诸武力
 go to bat for	为…说话,替…辩护;帮助
 go to bat for sb	go to bat for sb.\nv. 为某人辩护
@@ -69079,7 +69079,7 @@ he is still in his fifties	He is still in his fifties\n他还是五十多岁
 he just retired	He just retired\n他刚退休
 he knew a lot of people there	He knew a lot of people there\n他认识那里很多人
 he laugh best who laughlast	He laugh best who laughlast.\n谁笑在最后,谁笑得最好。
-he laughs best who laughs last	He laughs best who laughs last\n\n谁笑在最后,谁笑得最好;最后的胜利方谓之胜利;别高兴得太早\n<hr>\nHe laughs best who laughs last.\nst. 笑在最后笑得最好.
+he laughs best who laughs last	He laughs best who laughs last\n谁笑在最后,谁笑得最好;最后的胜利方谓之胜利;别高兴得太早\n<hr>\nHe laughs best who laughs last.\nst. 笑在最后笑得最好.
 he needed a blood transfusion	He needed a blood transfusion\n他需要输血
 he owns a hotel	He owns a hotel\n他拥有一家宾馆
 he plays the piano for his own enjoyment	He plays the piano for his own enjoyment\n他弹钢琴是为了自我欣赏
@@ -69774,7 +69774,7 @@ help system	帮助系统
 help window	帮助窗口
 help yourself	请自己动手用餐吧
 helper	n. 帮手,起帮助作用的东西
-helper applications	HELPER APPLICATIONS\n\n辅助应用程序,(与NETSCAPE或其他WEB浏览器配合共用的辅助应用程序,可提供NETSCAPE本身所没有的功能)
+helper applications	HELPER APPLICATIONS\n辅助应用程序,(与NETSCAPE或其他WEB浏览器配合共用的辅助应用程序,可提供NETSCAPE本身所没有的功能)
 helpers	辅助工
 helpfile	帮助文件
 helpful	a. 有帮助的,有益的,有用的
@@ -76864,7 +76864,7 @@ imprenation	受孕
 impresario	n. 演出者,主持人
 impress	n. 印象,特征,印记,压痕,强征\nvt. 使有印象,印,铭刻,传递,影响
 impress on	在…打上烙印,给…以深刻印象,使铭记
-impress sth upon ones mind	impress sth upon one's mind\n\n把某事印在某人的脑海中,使某人对某事留下深刻印象
+impress sth upon ones mind	impress sth upon one's mind\n把某事印在某人的脑海中,使某人对某事留下深刻印象
 impress with	impress ... with ...\n在…打上…烙印,给…以…深刻印象,使…铭记…
 impressafiner	单动盘磨机
 impressibility	n. 易感动,感受性
@@ -77633,7 +77633,7 @@ in ones own conceit	in one's own conceit\nad. 自以为
 in ones own good time	in one's own good time\n在某人方便的时候,在准备好的时候
 in ones own name	in one's own name\nad. 以自己的名义
 in ones own right	in one's own right\n根据自己的权利,凭自己的能力或资格,独自地
-in ones own way	in one's own way\n\n用他们自己的方式,我行我素地,随心所欲,自行其是;在某种程度上
+in ones own way	in one's own way\n用他们自己的方式,我行我素地,随心所欲,自行其是;在某种程度上
 in ones plate	in one's plate\n心情愉快,开心
 in ones polite way	in one's polite way\n彬彬有礼地,有礼貌地,客气地
 in ones pot	in one's pot\n喝醉酒,掉进酒坛子里
@@ -80471,7 +80471,7 @@ interhalogen	卤间化合物
 interim	a. 中间的,暂时的,临时的,间歇的\nn. 中间时期,过渡时期,暂定
 interionic	离子间; 离子间的
 interior	a. 内的,内部的;内地的;国内的;内心的\nn. 内地;内心,内在性质
-interior gateway protocol	Interior Gateway Protocol\n\n内部网关协议,(简称IGP,用于解决传输路径问题的协议)
+interior gateway protocol	Interior Gateway Protocol\n内部网关协议,(简称IGP,用于解决传输路径问题的协议)
 interiority	n. 内部
 interiorly	ad. 在内部,在国内,在内地
 interirrigation	灌溉间期
@@ -80612,12 +80612,12 @@ internecine	a. 互相残杀的,两败俱伤的,致命的
 internee	n. 被拘留者
 internegative	中间底片
 internet	n. 互联网络(由interconnection network\n组合成的新词，通过TCP/IP通讯协议，连结全世界的计算机网络，实现服务与资源的共享，它可提供\nftp，gopher，wais，news，telnet等服务)
-internet control message protocol	Internet Control Message Protocol\n\n协议名,(简称为ICMP,一个管理及测试IP是否正常的协议)
+internet control message protocol	Internet Control Message Protocol\n协议名,(简称为ICMP,一个管理及测试IP是否正常的协议)
 internet experiment note	Internet Experiment Note\n(简称为IEN
-internet monthly report	Internet Monthly Report\n\nInternet每月报告,(简称为IMR,报导目前研究成果,发现的问题等)
+internet monthly report	Internet Monthly Report\nInternet每月报告,(简称为IMR,报导目前研究成果,发现的问题等)
 internet research task force	Internet Research Task Force\n(简称为IRTF,研究Internet以后发展的组织)
-internet society	Internet Society\n\n(旨在支持Internet技术革新,刺激科学和学术交流及增进internet使用的非营利组织)
-internetwork packet exchange	Internetwork Packet eXchange\n\n通信协议,(Novell公司制订的用于Netware网络实现客户和服务器之间交换的通信协议)
+internet society	Internet Society\n(旨在支持Internet技术革新,刺激科学和学术交流及增进internet使用的非营利组织)
+internetwork packet exchange	Internetwork Packet eXchange\n通信协议,(Novell公司制订的用于Netware网络实现客户和服务器之间交换的通信协议)
 internetworking	网际互连
 internist	n. 内科医师
 internment	n. 拘留;收容
@@ -80932,7 +80932,7 @@ intramuscular	肌注
 intramyocardial	心肌内的
 intranarial	鼻孔内的
 intranatal	产期内的
-intranet	Intranet\n\n企业网,在一个企业或集团内部，应用INTERNET技术组建的局域网络
+intranet	Intranet\n企业网,在一个企业或集团内部，应用INTERNET技术组建的局域网络
 intranquil	a. 不安的
 intransigence	n. 不妥协;强硬
 intransigency	n. 不妥协;强硬
@@ -82624,7 +82624,7 @@ it is understood that	It is understood that ...\n当然…,不用说…,不言�
 it is up to you	It is up to you!\n由你决定
 it is whispered that	It is whispered that ...\n有人私下说,据说,据传…
 it makes differences to	对…关系重大
-it never rains but it pours	It never rains but it pours\n\n不下则已,一下倾盆;一波未平,一波又起;屋漏更遭连夜雨\n<hr>\nIt never rains but it pours.\nst. 不鸣则已一鸣惊人.
+it never rains but it pours	It never rains but it pours\n不下则已,一下倾盆;一波未平,一波又起;屋漏更遭连夜雨\n<hr>\nIt never rains but it pours.\nst. 不鸣则已一鸣惊人.
 it pays to do sth	It pays to do sth\n做某事合算,值得做某事
 it seems as though	It seems as though ...\n似乎…,好像…
 it seems that	It seems that ...\n似乎…,好像…
@@ -83580,7 +83580,7 @@ jump all over	扑向,袭击,攻击;斥责
 jump at	急于接受,欣然接受,抢着…
 jump at the bait	吞鱼饵;上钩,上当,受骗
 jump bail	交保后逃走
-jump down sbs throat	jump down sb's throat\n\n粗暴地对待,粗暴地回答;把某人驳斥得哑口无言,严厉地责备某人\n<hr>\njump down sb.'s throat\nv. 突然打断某人
+jump down sbs throat	jump down sb's throat\n粗暴地对待,粗暴地回答;把某人驳斥得哑口无言,严厉地责备某人\n<hr>\njump down sb.'s throat\nv. 突然打断某人
 jump for joy	高兴得跳起来,欢呼雀跃
 jump in	v. 投入
 jump in at the deep end	新手遇着大难题
@@ -84202,7 +84202,7 @@ keep on good terms with sb	keep on good terms with sb.\nv. 与某人保持友好
 keep on the rails	循规蹈矩,安分守己
 keep ones balance	keep one's balance\nv. 保持平衡
 keep ones breath to cool ones porridge	keep one's breath to cool one's porridge\nv. 多说无用
-keep ones chin up	keep one's chin up\n\n打起精神,振作起来,不气馁;勇敢地面对现实,不畏艰难
+keep ones chin up	keep one's chin up\n打起精神,振作起来,不气馁;勇敢地面对现实,不畏艰难
 keep ones company	keep one's company\n陪伴某人,和某人作伴
 keep ones countenance	keep one's countenance\n板着面孔,不动声色,忍住不笑
 keep ones distance	keep one's distance\n疏远,回避
@@ -84507,7 +84507,7 @@ kermesite	红锑矿
 kermess	n. 庙会;大市集;义卖会
 kermet	Kermet\n克美特合金
 kermis	n. 庙会;大市集;义卖会
-kermit	Kermit\n\n文件传输协议,(大多数操作系统及链接软件都对此提供了支持)
+kermit	Kermit\n文件传输协议,(大多数操作系统及链接软件都对此提供了支持)
 kern	n. [字体的] 上下突出部份
 kerne	n. [爱尔兰] 轻装步兵;农夫
 kernel	n. 内核\nn. 核心,中心,精髓
@@ -88998,7 +88998,7 @@ like magic	像着了魔似地,不可思议地;迅速地,飞快地
 like minds think alike	Like minds think alike\n英雄所见略同
 like nothing on earth	ad. 珍奇,稀少
 like old boots	ad. 可怕地
-like one oclock	like one o'clock\n\n迅速地,立刻,说时迟、那时快;津津有味地,十分起劲地
+like one oclock	like one o'clock\n迅速地,立刻,说时迟、那时快;津津有味地,十分起劲地
 like rabbits in a warren	人口稠密,拥挤不堪
 like sin	拼命地,猛烈地,发疯似地
 like sixty	ad. 飞快地
@@ -89856,7 +89856,7 @@ little slam	n. 小满贯
 little strokes fell great oaks	Little strokes fell great oaks.\nst. 水滴石穿.
 little thing	小东西,小家伙
 little things please little minds	小娃爱小物
-littleendian	little-endian\n\n(一种存放二进制数据的格式,其中所有数字的低位组放在最前面)
+littleendian	little-endian\n(一种存放二进制数据的格式,其中所有数字的低位组放在最前面)
 littleknown	little-known\nadj. 很少人知的
 littleness	n. 少量;些许;卑劣;偏狭
 littoral	a. 海滨的,海岸的,沿海的\nn. 沿海地,沿海地区
@@ -90110,7 +90110,7 @@ localize	使局部化,集中,局限
 localized	限局性的
 localizer	n. 局部器
 localizing beacon	定位信标
-locallocal machine	local/local machine\n\n本地端/本地机器,(当前正使用的计算机系统为LOCAL端,而远地为REMOTE端)
+locallocal machine	local/local machine\n本地端/本地机器,(当前正使用的计算机系统为LOCAL端,而远地为REMOTE端)
 locally	ad. 地方性地,局部性地,位置上
 locals	n. 当地
 localserver	LocalServer\n本地服务器
@@ -92456,7 +92456,7 @@ mail coach	邮递马车
 mail day	n. 邮件截止日
 mail document	Mail Document\n邮寄文档
 mail drop	邮筒,信箱;秘密联络地址
-mail exchange record	Mail Exchange Record\n\n邮件交换记录,(域名服务器保存的记录。它可以从服务器正确传送邮件到所属主机)
+mail exchange record	Mail Exchange Record\n邮件交换记录,(域名服务器保存的记录。它可以从服务器正确传送邮件到所属主机)
 mail exploder	邮件传递子系统,(它可以根据一个列表清单来传送邮件)
 mail gateway	邮件网关,(介于两个信件系统间,使其能够互相传递邮件的机器)
 mail man	邮递员
@@ -93683,7 +93683,7 @@ manageability	n. 易办,易处理,顺从
 manageable	a. 易办的,易管理的,易控制的
 managemenet	n. 管理
 management	n. 管理,处理,经营;资方,管理部门
-management information base	Management Information Base\n\n一组命令,(SNMP网络管理者发送到各计算机,询问网络状况的命令)
+management information base	Management Information Base\n一组命令,(SNMP网络管理者发送到各计算机,询问网络状况的命令)
 manager	n. 管理器,经理,管理人员,干事,董事
 manageress	n. 女经理,女管理人
 managerial	a. 管理的
@@ -99209,7 +99209,7 @@ mirky	a.\n黑暗的,阴沉的;(黑暗)浓密的;朦胧的;浓雾的;难懂的
 miroprofen	咪洛芬
 mirror	Mirror\nn. 镜子\nvt. 反映,反射,借鉴
 mirror image	镜像,一模一样
-mirror site	MIRROR SITE\n\n镜像区,(提供与主要FTP站相同内容的备份FTP站。其功能在于让用户多一个下载文件的FTP站)
+mirror site	MIRROR SITE\n镜像区,(提供与主要FTP站相同内容的备份FTP站。其功能在于让用户多一个下载文件的FTP站)
 mirror writing	n. 倒写
 mirroring	镜反射; 镜反射; 反射
 mirrow	n. 镜\nvt. 反映,反射
@@ -103339,7 +103339,7 @@ national holiday	n. 国定假日
 national income	国民收入
 national institute of standards and technology	National Institute of Standards and Techno-logy\n(简称为NIST,美国政府协助制定标准的一个组织)
 national salute	n. 为国家元首放的二十一响礼炮
-national science foundation	National Science Foundation\n\n(简称为NSF。为增进科学发展成立的一个美国政府机构)
+national science foundation	National Science Foundation\n(简称为NSF。为增进科学发展成立的一个美国政府机构)
 nationalisation	n. 同化;国营
 nationalise	v. 使成国家性的
 nationalism	n. 民族主义,民族之特性
@@ -103761,7 +103761,7 @@ negation	n. 否定,拒绝,不存在
 negationist	n. 否定论者
 negations	否定
 negative	n. 负数,底片\na. 否定的,消极的,负的,阴性的\nn. 负数,负值,否定,否定语
-negative acknowledgment	Negative Acknowledgment\n\n负响应,(简称为NAK。当计算机收到一个错误数据包时的响应)
+negative acknowledgment	Negative Acknowledgment\n负响应,(简称为NAK。当计算机收到一个错误数据包时的响应)
 negative capital	负债
 negative ion	n. 阴离子
 negative margin	压缩边界
@@ -104651,11 +104651,11 @@ network address	网络地址,(是一台计算机在某网络上的地址,用来�
 network card	Network Card\n网卡
 network connections	Network Connections\n网络连接
 network drive	网络驱动器
-network file system	Network File System\n\n网络文件系统,(是一个用来分享远端主机文件系统的网络协议)
-network information services	Network Information Services\n\n网络信息服务,(它可以协助网络用户使用网络提供的服务)
+network file system	Network File System\n网络文件系统,(是一个用来分享远端主机文件系统的网络协议)
+network information services	Network Information Services\n网络信息服务,(它可以协助网络用户使用网络提供的服务)
 network printer	网络打印机
 network settings	Network Settings\n网络设定
-network time protocol	Network Time Protocol\n\n网络时间协议,(一个使网络上的计算机时间同步的协议)
+network time protocol	Network Time Protocol\n网络时间协议,(一个使网络上的计算机时间同步的协议)
 networking	网络化,联网
 neu	神经鞘
 neufchatel	Neufchatel\nn. 法国原产的软白干酪之一种
@@ -105181,7 +105181,7 @@ news agency	通讯社
 news analyst	n. 评论员
 news bulletin	新闻广播,新闻简报
 news conference	n. 记者招待会
-news feed	NEWS FEED\n\n信件提供,(是指一台机器的NEWS服务器向另一台NEWS服务器提供信件)
+news feed	NEWS FEED\n信件提供,(是指一台机器的NEWS服务器向另一台NEWS服务器提供信件)
 news flash	电讯,简讯,新闻短讯
 news from nowhere	不知从哪里传出的消息,传闻
 news item	一条新闻,一则新闻
@@ -105197,7 +105197,7 @@ newsbreak	n. 有报导价值的事件
 newscast	n. 新闻广播
 newscaster	n. 新闻广播员,新闻评论广播员
 newsflash	n. 简短的新闻报道
-newsgroup	NEWSGROUP\n\n信件组,(在netnews中,可将信件分门别类地划分成不同区,称为信件组)
+newsgroup	NEWSGROUP\n信件组,(在netnews中,可将信件分门别类地划分成不同区,称为信件组)
 newshawk	n. 新闻记者
 newshen	n. 女性新闻记者
 newshound	n. 新闻记者
@@ -105214,7 +105214,7 @@ newspaperman	n. 新闻记者
 newspaperstyle column	newspaper-style column\nn. 报版样式栏
 newspeak	n. 在小说中所创的新语
 newsprint	n. 新闻用纸
-newsrc file	NEWSRC FILE\n\n信件记录文件,(记录用户加入的讨论群和已阅读过的文章等信息的数据文件)
+newsrc file	NEWSRC FILE\n信件记录文件,(记录用户加入的讨论群和已阅读过的文章等信息的数据文件)
 newsreader	n. 新闻广播员 ;\n软件名称,(该软件提供了连接USENET讨论群的功能)
 newsreel	n. 新闻影片
 newsroom	n. 编辑部,报章杂志阅览室,报纸贩卖部
@@ -109170,7 +109170,7 @@ omitis	肩炎
 omitted	省略了的
 ommateum	复眼
 ommatophore	担眼器
-ommm	OMMM\n\n程序名,(是一个专门用于OPUS-CBCS进行信件处理的工具程序)
+ommm	OMMM\n程序名,(是一个专门用于OPUS-CBCS进行信件处理的工具程序)
 omni	adj. 全能的
 omnia	咬封盖
 omnibearing	n. 多向方位
@@ -110027,7 +110027,7 @@ oniscoidea	Oniscoidea\n潮虫亚目
 onlap	超覆; 入侵超覆
 onlicence	on-licence\nn. 堂饮卖酒执照
 online	on-line\n联机,联成\n<hr>\n联机,在线的
-online computer library catalog	Online Computer Library Catalog\n\n在线计算机库目录,(与全世界一千多个图书馆连结的一个非营利组织)
+online computer library catalog	Online Computer Library Catalog\n在线计算机库目录,(与全世界一千多个图书馆连结的一个非营利组织)
 online help	联机帮助
 online version of the manual	Online version of the manual\n在线版手册
 onlooker	on-looker\nn. 旁观者\n<hr>\nn. 旁观者;观众
@@ -111902,7 +111902,7 @@ out of number	数不清,无数的
 out of occupation	失业
 out of office	离职,不当权,不执政,已下台
 out of ones bearings	out of one's bearings\n迷失方向,晕头转向,不知所措,束手无策
-out of ones depth	out of one's depth\n\n在水深过头的地方;超出自己的理解能力,对某人一窍不通
+out of ones depth	out of one's depth\n在水深过头的地方;超出自己的理解能力,对某人一窍不通
 out of ones dilemma	out of one's dilemma\n走出困境
 out of ones element	out of one's element\n如鱼出水,在不适宜的环境里;不擅长
 out of ones mind	out of one's mind\n疯了,神经错乱
@@ -113361,10 +113361,10 @@ packer	n. 包装者;打包商;批发商;包装机
 packet	n. 储存器,封套,小包\nvt. 打包,装进小包 ;\n数据包,(指为方便网络传输,将要传送的信息分割成的若干区段)
 packet jury	被买通的陪审团
 packet ship	n. 定期邮船
-packet switch node	Packet Switch Node\n\n包转换节点,(在包转换网络上收、送、转数据包的计算机)
+packet switch node	Packet Switch Node\n包转换节点,(在包转换网络上收、送、转数据包的计算机)
 packetize	分成包; 包格式化; 包化
 packets	包,分组
-packetswitching	packet-switching\n\n包转换方式,(该方式是将数据分成标准大小的数据包,这些包可以不同路径或次序送往目的地)
+packetswitching	packet-switching\n包转换方式,(该方式是将数据分成标准大小的数据包,这些包可以不同路径或次序送往目的地)
 packfong	锌白铜
 packhorse	n. 驮马
 packing	n. 包装,填垫材料,封函,行李
@@ -123724,7 +123724,7 @@ power station	发电站
 power supply	电源
 power takeoff	power take-off\nn. 动力输出装置
 power transmission	n. 电力传输
-powerbbs	POWERBBS\n\n(这是一套模拟下拉式操作的BBS系统,操作方式与PCBOARD相似)
+powerbbs	POWERBBS\n(这是一套模拟下拉式操作的BBS系统,操作方式与PCBOARD相似)
 powerboat	n. 机动艇,摩托艇
 powerdive	power-dive\nvt.\nvi. (使)俯冲骤降
 powerdown	power-down\nn. 断电
@@ -128655,13 +128655,13 @@ put ones hand in ones pocket	put one's hand in one's pocket\n慷慨解囊
 put ones hand to the plough	put one's hand to the plough\n着手,动手,行动起来
 put ones head in a noose	put one's head in a noose\nv. 自陷绝境
 put ones heart and soul into	put one's heart and soul into\n全心全意地做,认真去做…
-put ones house in order	put one's house in order\n\n把家里的事安排得有条有理;处理好自己的事情,正人先正己
+put ones house in order	put one's house in order\n把家里的事安排得有条有理;处理好自己的事情,正人先正己
 put ones mind to	put one's mind to\n全心全意地做,致力于,认真去做…
 put ones name down for	put one's name down for\nv. 申请成为…的候选人
 put ones neck into the noose	put one's neck into the noose\n自投罗网
 put ones oar in	put one's oar in\nv. 干涉
 put ones pride in ones pocket	put one's pride in one's pocket\n放下架子,谦虚,屈尊,忍辱含垢
-put ones shirt on	put one's shirt on\n\n对…孤注一掷,把所有得家当都压在…上面;对…充满必胜信心
+put ones shirt on	put one's shirt on\n对…孤注一掷,把所有得家当都压在…上面;对…充满必胜信心
 put ones shoulder out	put one's shoulder out\nv. 使肩膀脱臼
 put ones shoulder to the wheel	put one's shoulder to the wheel\n努力工作,拼命干
 put oneself forward	挺身而出
@@ -128873,7 +128873,7 @@ put up with	忍受,忍耐
 put upon	v. 欺骗,使成为牺牲品
 put upon the full stretch	v. 使极度紧张,使全力以赴
 put wise	让…了解
-put words into sbs mouth	put words into sb's mouth\n\n教某人如何说话,越俎代庖,自作主张代人发表意见;诬赖某人说过某些话\n<hr>\nput words into sb.'s mouth\nv. 教某人如何讲
+put words into sbs mouth	put words into sb's mouth\n教某人如何说话,越俎代庖,自作主张代人发表意见;诬赖某人说过某些话\n<hr>\nput words into sb.'s mouth\nv. 教某人如何讲
 put wrinkles in ones brows	put wrinkles in one's brows\n皱眉,蹙眉;眉头一皱,计上心来
 put years on	使显得比实际年龄大,使显得苍老
 put your books down on the table	Put your books down on the table\n把你的书放下来摆在桌子上
@@ -129928,7 +129928,7 @@ quickstep	n. 快步,快步进行曲,急拍的狐步
 quickstick	快粘
 quickstone	流积岩
 quicktempered	quick-tempered\na. 性急的,易怒的
-quicktime	QuickTime\n\n视频播放软件,(美国苹果计算机公司开发的视频播放软件,也是该公司的一个注册商标)
+quicktime	QuickTime\n视频播放软件,(美国苹果计算机公司开发的视频播放软件,也是该公司的一个注册商标)
 quicktongued	adj. 快嘴
 quicktran	n. 快速翻译语言
 quickwitted	quick-witted\na. 富有机智的,机敏的
@@ -134718,7 +134718,7 @@ reversal	n. 翻转,颠倒,反转
 reverse	Reverse\nn. 相反,背面,倒退,挫折,失败\na. 反面的,相反的,反向的,颠倒的\nvt. 颠倒,逆转
 reverse a conviction	翻案,推翻判决
 reverse a verdict	推翻裁决,翻案
-reverse address resolution protocol	Reverse Address Resolution Protocol\n\n地址转换协议,(一种将硬件实际地址转成IP地址的协议)
+reverse address resolution protocol	Reverse Address Resolution Protocol\n地址转换协议,(一种将硬件实际地址转成IP地址的协议)
 reverse gear	倒车档
 reverse oneself	完全改变主张,改弦易辙,逆转
 reverse order	倒序
@@ -136674,7 +136674,7 @@ rpm	Rpm\nn. 每分钟转数
 rpn	n. 逆波兰表示法
 rps	n. revolutions persecond的简写
 rr	RR\n接收准备好
-rs232	RS-232\n\n(这是由电子工业协会制订的一种串联式非同步通讯的公共规则)\n<hr>\nn. 串行通讯连接的工业标准
+rs232	RS-232\n(这是由电子工业协会制订的一种串联式非同步通讯的公共规则)\n<hr>\nn. 串行通讯连接的工业标准
 rs232c	n. rs232c
 rsa	RSA\n非对称密钥密码算法
 rsp	RSP\n可靠流协议
@@ -143171,7 +143171,7 @@ show of hands	举手表决
 show off	炫耀,卖弄
 show ones cards	show one's cards\n摊牌,兜老底,赤诚相见,公开意图
 show ones colors	show one's colors\n现出本来面目
-show ones colours	show one's colours\n\n露出真面目,原形毕露;摊牌,兜老底,兵戎相见,公开意图
+show ones colours	show one's colours\n露出真面目,原形毕露;摊牌,兜老底,兵戎相见,公开意图
 show ones face	show one's face\n露面,出现,到场
 show ones hand	show one's hand\n摊牌,兜老底,兵戎相见,公开意图
 show ones head	show one's head\nv. 到场
@@ -146038,7 +146038,7 @@ soiree	n. 晚会,黄昏时的聚会
 soja	n. 大豆
 sojourn	n. 逗留,旅居\nvi. 逗留,旅居
 sojourner	n. 旅居者;寄居者
-soka gakkai	Soka Gakkai\n\n[日]创价学会(日本一佛教教派,强调主动改宗以及用祈祷解决人类问题)
+soka gakkai	Soka Gakkai\n[日]创价学会(日本一佛教教派,强调主动改宗以及用祈祷解决人类问题)
 soke	n. 司法权,司法辖区
 sol	n. 大音阶的第五音,秘鲁的货币,溶胶
 sola	n. 蔸科合萌属植物[其蕊可制帽子]
@@ -156965,7 +156965,7 @@ terminability	n. 有期限,可终止
 terminable	a. 可终止的,有期限的
 terminableness	n. 可终止;有期限
 terminal	a. 末端的,终点的;每期的;末期的,晚期的;\nn. 末端,终点;端子,线接头;终点站;\nn. [自]终端(设备)
-terminal access controller	Terminal Access Controller\n\n终端访问控制器,(简称为'TAC',连接终端机到Internet的装置)
+terminal access controller	Terminal Access Controller\n终端访问控制器,(简称为'TAC',连接终端机到Internet的装置)
 terminal charges	上货费,卸货费
 terminal emulation	Terminal Emulation\n终端仿真
 terminal emulator	程序名,(使PC机模拟成主机的终端机程序)
@@ -158497,7 +158497,7 @@ thelyplasty	乳头成形术
 them	pron. 他们,她们,它们;他们,她们,它们
 thematic	a. 题目的,主题的,主旋律的
 theme	n. 主题,论题,话题,题目,作文题
-theme park	Theme park\n\n(陈设布置围绕诸如野生动物,水生物,幻想世界,亚非文化等一个或数个主题而安排的)主题游乐园
+theme park	Theme park\n(陈设布置围绕诸如野生动物,水生物,幻想世界,亚非文化等一个或数个主题而安排的)主题游乐园
 theme song	主题歌
 themis	Themis\nn. 西蜜斯女神,法律,裁判
 themselves	pron. 他们自己,她们自己,它们本身;他们亲自;他自己
@@ -160141,7 +160141,7 @@ time slice	n. 时间片
 time slides by	Time slides by\n时光荏苒
 time slot	n. 时间空档
 time stamp for file	n. 文件的时间标记
-time to live	Time to Live\n\n存活时间,(简称为'TTL',一个数据包在网络上可以存活的时间)
+time to live	Time to Live\n存活时间,(简称为'TTL',一个数据包在网络上可以存活的时间)
 time trial	[体](指滑雪,自行车,汽车等项目中各选手分别而非同时进行的)各别计时赛
 time zone	n. 时区
 timeassignment	time-assignment\n时间分配
@@ -164323,7 +164323,7 @@ tsumebite	绿磷铅铜矿
 tsunami	n. 海啸
 tsunamite	海啸岩
 tsutsugamushi	恙虫; 恙虫病
-tsync	TSYNC\n\n同步信号,(两个FTS兼容的BBS站台发送信件时,用来沟通协议的一种同步信号)
+tsync	TSYNC\n同步信号,(两个FTS兼容的BBS站台发送信件时,用来沟通协议的一种同步信号)
 tt	t.t\nn. 电汇
 ttc	TTC\n氯化三苯基四氮唑
 ttcn	TTCN\n树与表组合记法
@@ -168767,7 +168767,7 @@ usefulness	n. 有用
 useless	a. 无用的,无效的,无益的
 uselessly	ad. 无用地
 uselessness	n. 无用
-usenet	USENET\n\n(在INTERNET上,以讨论群作为分类依据的一种全球讯息交换网络系统)
+usenet	USENET\n(在INTERNET上,以讨论群作为分类依据的一种全球讯息交换网络系统)
 usenet news	USENET NEWS\n(它既指USENET本身,也指NEWS软件和信件本身)
 user	n. 使用者 ;   用户
 user defined	User Defined\n用户自定义
@@ -168918,7 +168918,7 @@ uttermost	a. 最远的,最大的
 uucp	UUCP\nunix到unix复制程序   ;   UNIX 间相互收发文件的程序
 uudecode	能将UUencode所加码的档案转换回原来的资料
 uuencode	加码方法之一,能将二进位资料转换成ASCII的档案
-uuencodeuudecode	UUENCODE/UUDECODE\n\n(在INTERNET上常用的二进位转成文字及文字转换成二进位的标准方法)
+uuencodeuudecode	UUENCODE/UUDECODE\n(在INTERNET上常用的二进位转成文字及文字转换成二进位的标准方法)
 uuivertor	变频器
 uval	磺异苯酮
 uvala	灰岩盆; 干宽谷
@@ -168962,12 +168962,12 @@ v21	v.21\nITU-T的数据机之标准,其速度为300dps
 v22	v.22\nITU-T的数据机之标准,其速度为1200dps
 v22bis	v.22bis\nITU-T的数据机之标准,其速度为2400dps
 v23	v.23\nITU-T的数据机之标准,其速度以75dps传送,1200dbs接收
-v24	V.24\n\nV.24协议,(一种以每秒9600位元为最高传输速率的CCITT协议)
+v24	V.24\nV.24协议,(一种以每秒9600位元为最高传输速率的CCITT协议)
 v25	V.25\nV.25协议,(一种专用于自动呼叫与回应的 CCITT 协议)
 v32	v.32\nITU-T的数据机之标准,其速度为9600dps
 v32bis	v.32bis\nITU-T的数据机之标准,其速度为14000dps
 v34	v.34\nITU-T的数据机之标准,其速度为28800dps
-v35	V.35\n\nV.35协议,(一种以每秒64000位元为最高传输速率的CCITT协议)
+v35	V.35\nV.35协议,(一种以每秒64000位元为最高传输速率的CCITT协议)
 v42	v.42\nITU-T资料传输错误更正之标准
 v42bis	v.42bis\nITU-T资料传输错误更正加上资料压缩之标准
 va	v. 音乐继续下去;继续
@@ -170788,7 +170788,7 @@ virtu	n. 艺术品爱好,古董
 virtual	n. 虚拟\na. 虚的,实质的,有效的,事实上的
 virtual drive	虚拟驱动器
 virtual memory	虚拟内存
-virtual terminal	VIRTUAL TERMINAL\n\n虚拟终端,(为了使不同规格终端机可统一处理某数据或程序,定义的一种终端标准)
+virtual terminal	VIRTUAL TERMINAL\n虚拟终端,(为了使不同规格终端机可统一处理某数据或程序,定义的一种终端标准)
 virtual value	n. 有效值
 virtualization	虚拟化
 virtually	ad. 实质上,实际上
@@ -172347,7 +172347,7 @@ weather eye	n. 警惕,善于观测天气的眼睛
 weather forecast	天气预报
 weather map	n. 天气图
 weather on	占了…的上风,取得了对…的优势
-weather ones way	weather one's way\n\n在恶劣的天气里航行,顶风冒雨前进,不顾恶劣的天气继续行进
+weather ones way	weather one's way\n在恶劣的天气里航行,顶风冒雨前进,不顾恶劣的天气继续行进
 weather out	因天气不好而取消;挺过,熬过,克服…
 weather permitting	只要天气许可,如果天气晴好
 weather service	n. 气象服务
@@ -172385,8 +172385,8 @@ weaverbird	n. 织巢鸟之一种
 weaving	织造; 横摆运动; 横向摆动
 weazen	a. 皱缩的;枯萎的
 web	n. 网,蛛丝,蹼,织物,圈套,卷筒纸\nvi. 生蹼,形成网\nvt. 织蜘蛛网于,使落入圈套\n<hr>\n.WEB\n环球信息网
-web browser	WEB BROWSER\n\nWEB浏览器,(浏览WEB的用户接口,NETSCAPE就是一种可读取图形的WEB浏览器)
-web crawler	WEB CRAWLER\n\n程序名,(根据用户输入的关键字来搜寻WEB数据库的软件)
+web browser	WEB BROWSER\nWEB浏览器,(浏览WEB的用户接口,NETSCAPE就是一种可读取图形的WEB浏览器)
+web crawler	WEB CRAWLER\n程序名,(根据用户输入的关键字来搜寻WEB数据库的软件)
 web page	WEB PAGE\nWEB页,(WEB浏览器可读取的文件,一个WEB\nPAGE可以有许多复杂的版面变化)
 web page starter	Web Page Starter\n网页启动器
 web server	WEB SERVER\nWEB服务器,(环球信息网内的服务器)
@@ -172858,7 +172858,7 @@ whats bred in the bone will come out in the fles	What's bred in the bone will co
 whats cool	What's Cool?\n最爽的？
 whats done cannot be undone	What's done cannot be undone.\nst. 覆水难收.
 whats his native language	What's his native language\n他的本国语是什么
-whats in a name	What's in a name\n\n名字有什么要紧?名称是无关紧要的,名称是约定俗成的
+whats in a name	What's in a name\n名字有什么要紧?名称是无关紧要的,名称是约定俗成的
 whats lost is lost	What's lost is lost\n失去的就永远失去了,覆水难收
 whats more	what's more\n更重要的是,更有甚者,而且
 whats new	What's New?\n最新的?
@@ -173983,7 +173983,7 @@ with ones pant down	with one's pant down\n处于尴尬状态
 with ones pants down	with one's pants down\n尴尬地,窘迫地
 with ones shoulder to collar	with one's shoulder to collar\n勤劳地
 with ones tongue hanging out	with one's tongue hanging out\n口渴,渴望,殷切盼望
-with ones tongue in cheek	with one's tongue in cheek\n\n说话不老实,说话带刺,假心假意地,毫无诚意地,话里有话地,挖苦地
+with ones tongue in cheek	with one's tongue in cheek\n说话不老实,说话带刺,假心假意地,毫无诚意地,话里有话地,挖苦地
 with ones tongue in ones cheek	with one's tongue in one's cheek\n虚情假意地,挖苦地
 with ones whole being	with one's whole being\n竭尽全力
 with ones whole haerat	with one's whole haerat\n全心全意的
@@ -174123,7 +174123,7 @@ within sbs danger	within sb's danger\n在某人的掌管下,在某人的势力�
 within sbs discretion	within sb's discretion\n任某人自行决定,任意地
 within sbs domain	within sb's domain\n是某人的专长
 within sbs grasp	within sb.'s grasp\nad. 为某人力所能及
-within sbs reach	within sb's reach\n\n在某人够得着的地方;在某人力所能及的范围内,是某人能够理解的
+within sbs reach	within sb's reach\n在某人够得着的地方;在某人力所能及的范围内,是某人能够理解的
 within sbs recollection	within sb's recollection\n在某人的记忆中,记得,记忆犹新
 within sight of	在…视线之内,看见
 within the age bracket of	在…年龄组内
@@ -174644,7 +174644,7 @@ world power	n. 世界强国
 world series	全美职业棒球冠军赛
 world war one	n. 第一次世界大战
 world war two	n. 第二次世界大战
-world wide web	WORLD WIDE WEB\n\n(INTERNET上的可存取资源综合系统,可利用URL表示的寻址访问)
+world wide web	WORLD WIDE WEB\n(INTERNET上的可存取资源综合系统,可利用URL表示的寻址访问)
 world without end	永远,永久
 worldbeater	world-beater\nn. 举世无比的人,出人头地者\n<hr>\nn. 举世无比的人
 worldclass	world-class\na. 世界第一的
@@ -175089,7 +175089,7 @@ wwwicmaccn	www.icm.ac.cn\n中科院化工冶金研究所
 wwwidsoftwarecom	www.idsoftware.com\nid软件(Doom)
 wwwiflyswacom	www.iflyswa.com\n西南航空公司主页
 wwwigolfcom	www.igolf.com\niGolf
-wwwihepaccn	www.ihep.ac.cn\n\n中国科学院高能物理研究所计算中心,高能物理研究所
+wwwihepaccn	www.ihep.ac.cn\n中国科学院高能物理研究所计算中心,高能物理研究所
 wwwimscomtw	www.ims.com.tw\n嘉合资讯
 wwwinfoprocomtw	www.infopro.com.tw\n资讯传真
 wwwinstallshieldcom	www.InstallShield.com\n安装盾公司的网址
@@ -175191,7 +175191,7 @@ wwwschwabcom	www.schwab.com\n(联机Charles Schwab)
 wwwscificom	www.scifi.com\n联机科幻频道
 wwwscuteducn	www.scut.edu.cn\n华南理工大学
 wwwsdcmtcocn	www.sdcmt.co.cn\n山东济南新媒体
-wwwsearchcom	www.search.com\n\n美国网络检索公司主页,该公司把几乎所有的检索结点放在一起
+wwwsearchcom	www.search.com\n美国网络检索公司主页,该公司把几乎所有的检索结点放在一起
 wwwseednettw	www.seed.net.tw\nSEEDNET
 wwwseueducn	www.seu.edu.cn\n东南大学
 wwwsfgatecom	www.sfgate.com\n旧金山时报/查看
@@ -175289,7 +175289,7 @@ wythes	烟囱隔板
 wyvern	n. 双足飞龙
 x	n. 字母x
 x ray	n. X光
-x25	X.25\n\n协议名,(一种专用于数据终端设备与数据包交换网络间的CCITT\n协议)
+x25	X.25\n协议名,(一种专用于数据终端设备与数据包交换网络间的CCITT\n协议)
 xalostocite	蔷薇榴石
 xalsonte	粗粒砂; 砾石堆积
 xanadu	n.  世外桃源; 富于田园美的地方
@@ -176335,7 +176335,7 @@ zoom past	疾速而过,呼啸而过
 zoom up	陡直上升,陡然上涨
 zoomac	n. 急速上升\nv. 突然扩大,急速上升
 zoomagnetism	n. 动物磁气
-zoomail	ZOOMAIL\n\n压缩信包,(指经过压缩程序处理的信件邮包,这里表示信包是使用ZOO压缩的)
+zoomail	ZOOMAIL\n压缩信包,(指经过压缩程序处理的信件邮包,这里表示信包是使用ZOO压缩的)
 zoomancy	n. 动物占卜
 zoomastigina	Zoomastigina\n动鞭纲
 zoomer	n. 伸缩镜头
